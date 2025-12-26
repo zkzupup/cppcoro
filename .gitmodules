@@ -1,4 +1,4 @@
 [submodule "cake"]
 	path = tools/cake
-	url = https://github.com/lewissbaker/cake.git
+	url = https://github.com/zkzupup/cake.git
 	branch = clang
